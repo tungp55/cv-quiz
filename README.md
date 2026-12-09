@@ -6,3 +6,5 @@
 - Lọc theo chương, nguồn câu hỏi (đề mẫu / kiểu đề thi / ghi nhớ), độ khó.
 - Mobile: vuốt trái/phải để sang câu tiếp; PWA dùng offline. Tiến độ lưu trong trình duyệt.
 - Khi cập nhật: build lại `index.html` từ dữ liệu JSON và đổi `VERSION` trong `sw.js`.
+
+Web: https://tungp55.github.io/cv-quiz/
